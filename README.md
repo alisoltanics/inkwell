@@ -222,7 +222,10 @@ Version tags matching `v*` trigger GitHub Actions to build Linux x64, Windows x6
 ## Credits
 
 - **Ali Soltani** — design, code and releases.
-- **DeepSeek** — AI pair-programmer on this repository: features, refactors and the headless test harnesses used before each release.
+
+## License
+
+[MIT](LICENSE) © 2026 Ali Soltani
 
 ---
 

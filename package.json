@@ -3,6 +3,7 @@
   "version": "1.12.0",
   "description": "A clean Markdown editor with live preview, AI assistance, and Telegram sharing",
   "main": "main.js",
+  "license": "MIT",
   "homepage": "https://github.com/alisoltanics/inkwell",
   "author": {
     "name": "Inkwell",
